@@ -1,0 +1,65 @@
+// Re-export all AI components with React AI naming convention
+export { Actions as ReactAIActions } from './ai-elements/actions';
+export { Artifact as ReactAIArtifact } from './ai-elements/artifact';
+export { Branch as ReactAIBranch } from './ai-elements/branch';
+export { ChainOfThought as ReactAIChainOfThought } from './ai-elements/chain-of-thought';
+export { CodeBlock as ReactAICodeBlock } from './ai-elements/code-block';
+export { Context as ReactAIContext } from './ai-elements/context';
+export { Conversation as ReactAIConversation } from './ai-elements/conversation';
+export { Image as ReactAIImage } from './ai-elements/image';
+export { InlineCitation as ReactAIInlineCitation } from './ai-elements/inline-citation';
+export { Loader as ReactAILoader } from './ai-elements/loader';
+export { Message as ReactAIMessage } from './ai-elements/message';
+export { OpenIn as ReactAIOpenInChat } from './ai-elements/open-in-chat';
+export { PromptInput as ReactAIPromptInput } from './ai-elements/prompt-input';
+export { Reasoning as ReactAIReasoning } from './ai-elements/reasoning';
+export { Response as ReactAIResponse } from './ai-elements/response';
+export { Sources as ReactAISources } from './ai-elements/sources';
+export { Suggestion as ReactAISuggestion } from './ai-elements/suggestion';
+export { Task as ReactAITask } from './ai-elements/task';
+export { Tool as ReactAITool } from './ai-elements/tool';
+export { WebPreview as ReactAIWebPreview } from './ai-elements/web-preview';
+
+// Also export original names for compatibility
+export { Actions } from './ai-elements/actions';
+export { Artifact } from './ai-elements/artifact';
+export { Branch } from './ai-elements/branch';
+export { ChainOfThought } from './ai-elements/chain-of-thought';
+export { CodeBlock } from './ai-elements/code-block';
+export { Context } from './ai-elements/context';
+export { Conversation } from './ai-elements/conversation';
+export { Image } from './ai-elements/image';
+export { InlineCitation } from './ai-elements/inline-citation';
+export { Loader } from './ai-elements/loader';
+export { Message } from './ai-elements/message';
+export { OpenIn as OpenInChat } from './ai-elements/open-in-chat';
+export { PromptInput } from './ai-elements/prompt-input';
+export { Reasoning } from './ai-elements/reasoning';
+export { Response } from './ai-elements/response';
+export { Sources } from './ai-elements/sources';
+export { Suggestion } from './ai-elements/suggestion';
+export { Task } from './ai-elements/task';
+export { Tool } from './ai-elements/tool';
+export { WebPreview } from './ai-elements/web-preview';
+
+// UI Components re-exports
+export * from './ui/button';
+export * from './ui/input';
+export * from './ui/textarea';
+export * from './ui/badge';
+export * from './ui/card';
+export * from './ui/sheet';
+export * from './ui/dialog';
+export * from './ui/drawer';
+export * from './ui/dropdown-menu';
+export * from './ui/command';
+export * from './ui/tooltip';
+export * from './ui/scroll-area';
+export * from './ui/separator';
+export * from './ui/skeleton';
+export * from './ui/progress';
+export * from './ui/tabs';
+export * from './ui/hover-card';
+export * from './ui/avatar';
+export * from './ui/toggle';
+export * from './ui/sidebar';
